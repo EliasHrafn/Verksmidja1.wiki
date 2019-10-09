@@ -1,0 +1,2 @@
+Þetta er skirslan fyrir Arduino 3.1 box, 
+boxið er hannað í tinkercad, boxið sem ég hannaði er aðeins stærra en Arduino til þess að það sé hægt að taka það úr og settja það léttilega í, það eru 2 lok á því eitt er með göttum til þess að taka víra upp úr
