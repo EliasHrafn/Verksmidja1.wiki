@@ -7,13 +7,13 @@ boxið er hannað í tinkercad, boxið sem ég hannaði er aðeins stærra en Ar
 Vandamál sem þurfti að leysa:
 Arduino yrði laust an festinga - þannig að boxið notar pinna til þess að halda arduino þannig að það færist ekki mikið um meðan það er ferðast með það. 
 
-![Mælingar](https://github.com/EliasHrafn/Verksmidja1/blob/master/Mælingar.PNG)
-
 Power input þurfa að vera aðgengileg - þannig að það eru göt á framhlið fyrir power input.
 
 Lokinn gætu bara runnið úr - það er pinni sem fer í gegnum holu sem nær í gegnum bæði lokinn og er aðeins ofan í hliðinna á boxinnu til þess að halda lokunum á sínum stað.
 
 boxið var síðan merkt með því að skera inn nafn í eina hlið boxinns.
+
+![Mælingar](https://github.com/EliasHrafn/Verksmidja1/blob/master/Mælingar.PNG)
 
 Verklag: first var fundið ú hve stór botninn þurfti að vera, síðan vou veggir settir á, með útmældi arduino sem var inn í tinkercad. 
 
