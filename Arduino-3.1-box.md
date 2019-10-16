@@ -22,4 +22,4 @@ Eftir að veggir voru komir voru lokinn gerð, og eitt þeirra er með götum ti
 síðan var það að gera göt til að fest arduino og fyrir power, festingarnar eru þannig að arduino er rennt í power götinn og síðan pinnar fyrir bakvið það til að halda því.
 
 * [Tinkercad teikning](https://www.tinkercad.com/things/lR3WHMiinhZ-tremendous-lappi-krunk/edit)
-* [Teikning á github[Tremendous Lappi-Krunk.stl]]
+* [[Teikning á github|Tremendous Lappi-Krunk.stl]]
