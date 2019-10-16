@@ -7,7 +7,7 @@ boxið er hannað í tinkercad, boxið sem ég hannaði er aðeins stærra en Ar
 Vandamál sem þurfti að leysa:
 Arduino yrði laust an festinga - þannig að boxið notar pinna til þess að halda arduino þannig að það færist ekki mikið um meðan það er ferðast með það. 
 
-![https://github.com/EliasHrafn/Verksmidja1/blob/master/Mælingar.PNG]
+[!https://github.com/EliasHrafn/Verksmidja1/blob/master/Mælingar.PNG]
 
 Power input þurfa að vera aðgengileg - þannig að það eru göt á framhlið fyrir power input.
 
