@@ -13,5 +13,5 @@ Skýrslan
 * Boxið er 120mm langt, 90mm breitt og 40mm hátt, tab breidd er 10mm
 * Stjörnur voru notað í að gera mynstur á boxið
 * Text objects var notað til að merkja kassann
-![[Geymslukassi-Elías-H.svg]]
-[Pdf version af kassa[Geymslukassi-Elías-H.pdf]]
+# ![Geymslukassi-Elías-H.svg]
+# [|Pdf version af kassa|Geymslukassi-Elías-H.pdf]]
