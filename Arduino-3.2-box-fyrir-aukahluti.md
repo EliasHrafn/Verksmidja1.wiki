@@ -14,4 +14,4 @@ Skýrslan
 * Stjörnur voru notað í að gera mynstur á boxið
 * Text objects var notað til að merkja kassann
 # ![Geymslukassi-Elías-H.svg]
-# [|Pdf version af kassa|Geymslukassi-Elías-H.pdf]]
+# [[Pdf version af kassa|Geymslukassi-Elías-H.pdf]]
