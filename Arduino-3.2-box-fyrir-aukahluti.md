@@ -8,4 +8,4 @@
 * Stjörnur voru notað í að gera mynstur á boxið
 * Text objects var notað til að merkja kassann
 ### ![Mynd](https://github.com/EliasHrafn/Verksmidja1/blob/master/Geymslukassi-El%C3%ADas-H.svg)
-### [Pdf version af kassa](Geymslukassi-Elías-H.pdf)
+### [Pdf version af kassa](https://github.com/EliasHrafn/Verksmidja1/blob/master/Geymslukassi-El%C3%ADas-H.pdf)
