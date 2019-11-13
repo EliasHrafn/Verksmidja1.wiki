@@ -1,0 +1,4 @@
+# Verkefni 3
+
+* [[Arduino 3.1 box|Arduino 3.1 box]]
+* [[Arduino 3.2 Geymslkassi|Arduino 3.2 box fyrir aukahluti]]
