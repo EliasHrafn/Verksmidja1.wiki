@@ -3,3 +3,4 @@
 * [[Arduino 3.1 box|Arduino 3.1 box]]
 * [[Arduino 3.2 Geymslkassi|Arduino 3.2 box fyrir aukahluti]]
 ### Verkefni 4
+* [[Arduino skynjarar og verk æfingar]Pages for mages]
