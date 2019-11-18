@@ -2,10 +2,10 @@
 ### [Blink](https://youtu.be/eof2ycp2KRI)
 ### [RGB led](https://youtu.be/1IIu69bu3Wk)
 1. Hvað er þetta á Arduino og hlutverk þess?
-** Svar: þetta er til að aðlaga power inputið frá innstungum og batteríum þannig að það sé ekki of mikil straumur að fara í gegnum arduiono.
+* Svar: þetta er til að aðlaga power inputið frá innstungum og batteríum þannig að það sé ekki of mikil straumur að fara í gegnum arduiono.
 2. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
-** Svar: þetta er in-built led pinni
+* Svar: þetta er in-built led pinni
 3. Hver er munurinn á digtial og analog input pinnum?
-** Svar: digital getur bara verið HIGH og LOW en analog getur tekið fleiri upplysingar inn
+* Svar: digital getur bara verið HIGH og LOW en analog getur tekið fleiri upplysingar inn
 4. Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
-** Svar: Pvm er notað til að fá frekari stýringu á straum sem fer í gegn, sem þýðir að þú getir gert ljós dimt ef einhver fer framhja skynjara af einhverju tagi sem er tengdur koða sem myndi minnka straum sem ljósið fær
+* Svar: Pvm er notað til að fá frekari stýringu á straum sem fer í gegn, sem þýðir að þú getir gert ljós dimt ef einhver fer framhja skynjara af einhverju tagi sem er tengdur koða sem myndi minnka straum sem ljósið fær
