@@ -9,3 +9,4 @@
 * Svar: digital getur bara verið HIGH og LOW en analog getur tekið fleiri upplysingar inn
 4. Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
 * Svar: Pvm er notað til að fá frekari stýringu á straum sem fer í gegn, sem þýðir að þú getir gert ljós dimt ef einhver fer framhja skynjara af einhverju tagi sem er tengdur koða sem myndi minnka straum sem ljósið fær
+# [Blink Code](https://github.com/EliasHrafn/Verksmidja1/blob/master/Code%20for%20ardunino/Blink.ino)
