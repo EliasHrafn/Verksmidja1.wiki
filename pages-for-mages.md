@@ -1,6 +1,6 @@
 ## Verkefni 4
-[Blink](https://youtu.be/eof2ycp2KRI)
-[RGB led](https://youtu.be/1IIu69bu3Wk)
+# [Blink](https://youtu.be/eof2ycp2KRI)
+# [RGB led](https://youtu.be/1IIu69bu3Wk)
 1. Hvað er þetta á Arduino og hlutverk þess?
 * Svar: þetta er til að aðlaga power inputið frá innstungum og batteríum þannig að það sé ekki of mikil straumur að fara í gegnum arduiono.
 2. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
