@@ -1,6 +1,6 @@
 ## Verkefni 4
-### [Blink](https://youtu.be/eof2ycp2KRI)
-### [RGB led](https://youtu.be/1IIu69bu3Wk)
+* [Blink](https://youtu.be/eof2ycp2KRI)
+* [RGB led](https://youtu.be/1IIu69bu3Wk)
 1. Hvað er þetta á Arduino og hlutverk þess?
 * Svar: þetta er til að aðlaga power inputið frá innstungum og batteríum þannig að það sé ekki of mikil straumur að fara í gegnum arduiono.
 2. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
@@ -9,4 +9,4 @@
 * Svar: digital getur bara verið HIGH og LOW en analog getur tekið fleiri upplysingar inn
 4. Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
 * Svar: Pvm er notað til að fá frekari stýringu á straum sem fer í gegn, sem þýðir að þú getir gert ljós dimt ef einhver fer framhja skynjara af einhverju tagi sem er tengdur koða sem myndi minnka straum sem ljósið fær
-# [Blink Code](https://github.com/EliasHrafn/Verksmidja1/blob/master/Code%20for%20ardunino/Blink.ino)
+* [Blink Code](https://github.com/EliasHrafn/Verksmidja1/blob/master/Code%20for%20ardunino/Blink.ino)
