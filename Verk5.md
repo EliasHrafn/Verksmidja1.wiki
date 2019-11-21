@@ -1,5 +1,6 @@
 ### 5.1 Pushbutton (Digital Input) (2%)
-* Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)?
+* Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)?  
+*hey þetta er svar*
 * Afhverju þarf pinni 2 að vera tengdur við jörð?
 * Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
 ### 5.2 Potentiometer (Analog Input)(2%)
