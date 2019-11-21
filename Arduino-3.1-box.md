@@ -23,3 +23,4 @@ síðan var það að gera göt til að fest arduino og fyrir power, festingarna
 
 * [Tinkercad teikning](https://www.tinkercad.com/things/lR3WHMiinhZ-tremendous-lappi-krunk/edit)
 * [Teikning á github](https://github.com/EliasHrafn/Verksmidja1/blob/master/Tremendous%20Lappi-Krunk.stl)
+![Mynd af boxi](https://github.com/EliasHrafn/Verksmidja1/blob/master/Media%26myndir/Casing%20fyrir%20arduino.jpg)
