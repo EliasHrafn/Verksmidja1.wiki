@@ -1,15 +1,17 @@
 ### 5.1 Pushbutton (Digital Input) (2%)
 * Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)?  
 *þá myndi rafmagn fara framhjá viðnámi vegna þess að taki myndi fara í floating state þar sem hann er ekki með innbygt viðnám*
-* Afhverju þarf pinni 2 að vera tengdur við jörð?
+* Afhverju þarf pinni 2 að vera tengdur við jörð?  
+*ef það væri enginn jörð þá myndi pin 2 vera í floating state*
 * Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.  
+*þá breyti ég bara if í low og else í high*
 [Video af verki]()
 [Kóði fyrir pushbutton]()
 ### 5.2 Potentiometer (Analog Input)(2%)
 * Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
 * Hvað gerist ef við tengjum digital skynjara við analog pinna?  
 [Video af verki]()
-[Kóði fyrir pushbutton]()
+[Kóði fyrir potentiometer]()
 ### 5.3 Using the Serial Monitor (2%)
 * Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?  
 [Video af verki]()
