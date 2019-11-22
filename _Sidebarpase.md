@@ -5,4 +5,4 @@
 ### Verkefni 4
 * [[Arduino skynjarar og verk æfingar|pages for mages]]
 ### Verkefni 5
-* [[Verklegar æfingar og spurningar|Verk5]]
+* [[Verklegar æfingar og spurningar|Verkefni 5]]
