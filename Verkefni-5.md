@@ -10,6 +10,7 @@
 ### 5.2 Potentiometer (Analog Input)(2%)
 * Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?  
 *Það er verið að vinna með high og low gildi.*  
+*ADC er analog-to-digital-converter og það breytir analog gildum í digital sem sagt high eða low.*
 * Hvað gerist ef við tengjum digital skynjara við analog pinna?  
 *Það myndi ekki breyta miklu því analog pinni getur unnið eins og digital digital pinna.*  
 [Video af verki](https://youtu.be/HXqSWalufAw)  
@@ -33,6 +34,7 @@
 ### 5.6 Project 5: Mood Cue (servo motor) (2.5%)
 * Hvers vegna þarf að nota rafþéttir (e. capacitor) og hvað ber að varast við notkun þeirra?  
 *Þéttarinn virkar sem rafgeymir fyrir mótorinn til að nota, þannig að þegar hann ræsir tekur hann hleðslu frá þéttinum sem og Arduino hafa.*  
+*Varast skal því þéttar geyma straum einsog battery og geta þar leitt gefið straum frá sér.*
 * Afhverju snýst servo motor venjulega aðeins í hálfhring (180 gráður) en ekki í heilan hring (360 gráður)?  
 *vegna þess að stjórnkerfið á PWM staðpúlsum er ekki fær um að koma beiðnum yfir handahófskennt svið - verður að takmarka kortlagningu púlsbreiddar til stöðu og það er skynsamlega sett upp til að kortleggja eitthvað sem tengist gagnlegu sviðinu.*  
 [Video af verki](https://youtu.be/CysUmIgCRv0)  
